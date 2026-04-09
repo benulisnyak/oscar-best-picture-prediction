@@ -1,0 +1,11 @@
+ceremony_year,predicted_winner,predicted_winner_probability,model,actual_winner,correct,split
+2022,West Side Story,0.7018863114397806,logistic_regression,CODA,False,holdout
+2023,Top Gun: Maverick,0.6142771436055943,logistic_regression,Everything Everywhere All at Once,False,holdout
+2024,Oppenheimer,0.8016201619353709,logistic_regression,Oppenheimer,True,holdout
+2025,Anora,0.7940585565900635,logistic_regression,Anora,True,holdout
+2026,Sinners,0.7695257137056272,logistic_regression,One Battle after Another,False,holdout
+2022,Belfast,0.18947263140139825,gradient_boosting,CODA,False,holdout
+2023,Everything Everywhere All at Once,0.567310623116317,gradient_boosting,Everything Everywhere All at Once,True,holdout
+2024,The Holdovers,0.32708605839323107,gradient_boosting,Oppenheimer,False,holdout
+2025,Anora,0.4098103737909612,gradient_boosting,Anora,True,holdout
+2026,Sinners,0.5191857996462896,gradient_boosting,One Battle after Another,False,holdout

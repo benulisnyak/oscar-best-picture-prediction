@@ -1,0 +1,45 @@
+ceremony_year,predicted_winner,predicted_winner_probability,model,actual_winner,correct,split
+2005,Million Dollar Baby,0.9411097169335692,logistic_regression,Million Dollar Baby,True,rolling_backtest
+2006,Brokeback Mountain,0.9268393650086737,logistic_regression,Crash,False,rolling_backtest
+2007,Little Miss Sunshine,0.8620235995593195,logistic_regression,The Departed,False,rolling_backtest
+2008,Atonement,0.6383133866697549,logistic_regression,No Country for Old Men,False,rolling_backtest
+2009,The Curious Case of Benjamin Button,0.9096790148532661,logistic_regression,Slumdog Millionaire,False,rolling_backtest
+2010,Inglourious Basterds,0.966778993753814,logistic_regression,The Hurt Locker,False,rolling_backtest
+2011,Black Swan,0.8226788949006969,logistic_regression,The King's Speech,False,rolling_backtest
+2012,The Artist,0.8746857710280095,logistic_regression,The Artist,True,rolling_backtest
+2013,Argo,0.8041335650546184,logistic_regression,Argo,True,rolling_backtest
+2014,12 Years a Slave,0.8902072817480264,logistic_regression,12 Years a Slave,True,rolling_backtest
+2015,Birdman or (The Unexpected Virtue of Ignorance),0.8095054141024033,logistic_regression,Birdman or (The Unexpected Virtue of Ignorance),True,rolling_backtest
+2016,The Revenant,0.4908173155363681,logistic_regression,Spotlight,False,rolling_backtest
+2017,La La Land,0.9767296290529466,logistic_regression,Moonlight,False,rolling_backtest
+2018,The Shape of Water,0.8821483387565684,logistic_regression,The Shape of Water,True,rolling_backtest
+2019,A Star Is Born,0.8341452478998325,logistic_regression,Green Book,False,rolling_backtest
+2020,Joker,0.9513636484304672,logistic_regression,Parasite,False,rolling_backtest
+2021,Nomadland,0.983948740581016,logistic_regression,Nomadland,True,rolling_backtest
+2022,West Side Story,0.7018863114397808,logistic_regression,CODA,False,rolling_backtest
+2023,Everything Everywhere All at Once,0.5831446893342308,logistic_regression,Everything Everywhere All at Once,True,rolling_backtest
+2024,Oppenheimer,0.6492424100580753,logistic_regression,Oppenheimer,True,rolling_backtest
+2025,Anora,0.8323050820678111,logistic_regression,Anora,True,rolling_backtest
+2026,Sinners,0.6119190407238038,logistic_regression,One Battle after Another,False,rolling_backtest
+2005,Million Dollar Baby,0.5746256547796867,gradient_boosting,Million Dollar Baby,True,rolling_backtest
+2006,Brokeback Mountain,0.9799351377092125,gradient_boosting,Crash,False,rolling_backtest
+2007,The Departed,0.624823172611587,gradient_boosting,The Departed,True,rolling_backtest
+2008,No Country for Old Men,0.20185312067740788,gradient_boosting,No Country for Old Men,True,rolling_backtest
+2009,The Curious Case of Benjamin Button,0.9439432124944349,gradient_boosting,Slumdog Millionaire,False,rolling_backtest
+2010,Inglourious Basterds,0.9550027941477762,gradient_boosting,The Hurt Locker,False,rolling_backtest
+2011,The King's Speech,0.8146919409065868,gradient_boosting,The King's Speech,True,rolling_backtest
+2012,The Artist,0.44594316926970995,gradient_boosting,The Artist,True,rolling_backtest
+2013,Argo,0.9436662785562439,gradient_boosting,Argo,True,rolling_backtest
+2014,12 Years a Slave,0.7335505096448767,gradient_boosting,12 Years a Slave,True,rolling_backtest
+2015,Birdman or (The Unexpected Virtue of Ignorance),0.3602389849277304,gradient_boosting,Birdman or (The Unexpected Virtue of Ignorance),True,rolling_backtest
+2016,Mad Max: Fury Road,0.3265108017564624,gradient_boosting,Spotlight,False,rolling_backtest
+2017,La La Land,0.9081930179233102,gradient_boosting,Moonlight,False,rolling_backtest
+2018,Lady Bird,0.7063229026953027,gradient_boosting,The Shape of Water,False,rolling_backtest
+2019,A Star Is Born,0.5604926784987018,gradient_boosting,Green Book,False,rolling_backtest
+2020,Parasite,0.5914454342346104,gradient_boosting,Parasite,True,rolling_backtest
+2021,Promising Young Woman,0.6040845744505896,gradient_boosting,Nomadland,False,rolling_backtest
+2022,Belfast,0.18947263140139825,gradient_boosting,CODA,False,rolling_backtest
+2023,Everything Everywhere All at Once,0.45933327818516484,gradient_boosting,Everything Everywhere All at Once,True,rolling_backtest
+2024,The Holdovers,0.29881689195548905,gradient_boosting,Oppenheimer,False,rolling_backtest
+2025,Anora,0.5093409910582345,gradient_boosting,Anora,True,rolling_backtest
+2026,Sinners,0.5370082218727447,gradient_boosting,One Battle after Another,False,rolling_backtest

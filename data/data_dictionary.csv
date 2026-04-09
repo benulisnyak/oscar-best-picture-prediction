@@ -1,0 +1,10 @@
+column,description
+ceremony_year,Oscar ceremony year used as the prediction group
+film,Film nominated for Best Picture
+won,1 if the film won Best Picture and 0 otherwise
+budget_2026_usd,Estimated production budget adjusted to 2026 USD
+box_office_2026_usd,Worldwide box office adjusted to 2026 USD
+rt_avg_out_of_10,Average Rotten Tomatoes critic score on a 10-point scale
+rt_review_count,Number of Rotten Tomatoes critic reviews included in the score
+drama,1 if drama is treated as a genre flag and 0 otherwise
+percentage_return,Percent return based on budget and box office

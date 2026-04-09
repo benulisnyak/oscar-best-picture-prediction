@@ -1,0 +1,3 @@
+split,model,train_start_year,train_end_year,test_start_year,test_end_year,winner_pick_accuracy,nominee_accuracy,nominee_roc_auc,nominee_log_loss,nominee_brier_score
+holdout,logistic_regression,2000,2021,2022,2026,0.4,0.82,0.8133333333333332,0.3908779815975035,0.125943487442767
+holdout,gradient_boosting,2000,2021,2022,2026,0.4,0.9,0.7155555555555555,0.31421488227144734,0.0785794745375214

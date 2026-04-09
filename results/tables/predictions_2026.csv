@@ -1,0 +1,21 @@
+ceremony_year,film,won,pred_win_prob,model
+2026,Sinners,0,0.5370082218727447,gradient_boosting
+2026,One Battle after Another,1,0.3368161980005572,gradient_boosting
+2026,The Secret Agent,0,0.1100957345369826,gradient_boosting
+2026,Sentimental Value,0,0.051753934415360935,gradient_boosting
+2026,Marty Supreme,0,0.03981088670862834,gradient_boosting
+2026,Frankenstein,0,0.013503718128377917,gradient_boosting
+2026,Train Dreams,0,0.012343822668791056,gradient_boosting
+2026,Hamnet,0,0.008175154351301953,gradient_boosting
+2026,F1,0,0.006135567418625932,gradient_boosting
+2026,Bugonia,0,0.0050902462979763715,gradient_boosting
+2026,Sinners,0,0.6119190407238038,logistic_regression
+2026,One Battle after Another,1,0.27590790496059936,logistic_regression
+2026,Sentimental Value,0,0.2027892189963615,logistic_regression
+2026,The Secret Agent,0,0.20202857159363857,logistic_regression
+2026,Marty Supreme,0,0.16352037851619527,logistic_regression
+2026,Hamnet,0,0.10770091695093371,logistic_regression
+2026,Train Dreams,0,0.05705972744725813,logistic_regression
+2026,Bugonia,0,0.04253075932754293,logistic_regression
+2026,Frankenstein,0,0.031036042253161703,logistic_regression
+2026,F1,0,0.02372260475711842,logistic_regression

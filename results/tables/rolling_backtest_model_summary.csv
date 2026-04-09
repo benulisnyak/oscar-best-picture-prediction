@@ -1,0 +1,3 @@
+split,model,train_start_year,train_end_year,test_start_year,test_end_year,winner_pick_accuracy,nominee_accuracy,nominee_roc_auc,nominee_log_loss,nominee_brier_score
+rolling_backtest,logistic_regression,2000,2025,2005,2026,0.45454545454545453,0.7624309392265194,0.7578616352201257,0.5673779840061397,0.18131114501485457
+rolling_backtest,gradient_boosting,2000,2025,2005,2026,0.5,0.8674033149171271,0.7875929102344198,0.3595212413686653,0.09808131280986272
