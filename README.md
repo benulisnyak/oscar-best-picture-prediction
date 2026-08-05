@@ -1,6 +1,6 @@
 # Predicting Oscar Best Picture Winners
 
-This repository is a cleaned-up version of a project I started from two separate model scripts: one logistic regression baseline and one gradient boosted trees model. I wanted to turn it into something that looks and feels more like a real machine learning project, so I reorganized the code, added a shared feature pipeline, and saved the backtest outputs and plots in one place. I also kept the repo fully Python-only, so the walkthrough lives in a normal script instead of a notebook.
+This repository is a cleaned-up version of a project I started from two separate model scripts: one logistic regression baseline and one gradient boosted trees model.
 
 The goal is straightforward: given the Best Picture nominees for a ceremony year, rank them by estimated probability of winning and see whether the top-ranked film matches the actual winner.
 
